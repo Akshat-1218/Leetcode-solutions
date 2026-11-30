@@ -496,6 +496,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0601-human-traffic-of-stadium](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/0601-human-traffic-of-stadium) |
 | [0619-biggest-single-number](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/0619-biggest-single-number) |
 | [1068-product-sales-analysis-i](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1068-product-sales-analysis-i) |
+| [1141-user-activity-for-the-past-30-days-i](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1158-market-analysis-i](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1158-market-analysis-i) |
 | [1193-monthly-transactions-i](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1193-monthly-transactions-i) |
 | [1211-queries-quality-and-percentage](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1211-queries-quality-and-percentage) |
