@@ -502,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1211-queries-quality-and-percentage](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1280-students-and-examinations) |
+| [1321-restaurant-growth](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1321-restaurant-growth) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1393-capital-gainloss](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1393-capital-gainloss) |
 | [1484-group-sold-products-by-the-date](https://github.com/Akshat-1218/Leetcode-solutions/tree/master/1484-group-sold-products-by-the-date) |
